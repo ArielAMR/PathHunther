@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<head>
+    <title>PathHunter ESP32</title>
+    <meta http-equiv='refresh' name='viewport' content='width=device-width, initial-scale=1' charset='UTF-8'/>
+</head>
+<body lang='fr'>
+    <button id="slow">slow</button>
+    <button id="fast">fast</button>
+    </br>
+    <button id="slowrev">slowrev</button>
+    <button id="fastrev">fastrev</button>
+    </br>
+    <button id="stop">stop</button>
+
+    <script>
+        // Button event listeners
+        document.getElementById('slow').addEventListener('click', async () => {
+            await fetch('/slow');
+        });
+        document.getElementById('fast').addEventListener('click', async () => {
+            await fetch('/fast');
+        });
+        document.getElementById('slowrev').addEventListener('click', async () => {
+            await fetch('/slowrev');
+        });
+        document.getElementById('fastrev').addEventListener('click', async () => {
+            await fetch('/fastrev');
+        });
+        document.getElementById('stop').addEventListener('click', async () => {
+            await fetch('/stop');
+        });
+    </script>
+
+</body>
+</html>
